@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+package-lock.json
+
+# uv lock file
+uv.lock
+
+# Generated docs
+Purview_Consolidated_Questions_Update.docx
+purview_consolidated_questions_update.md
+generate_docx.js

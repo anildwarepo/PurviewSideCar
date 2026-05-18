@@ -1,0 +1,11 @@
+name,acronym,description,status,domain_id,domain_name,id
+Customer,CUST,An individual or organization that purchases goods or services from the company.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,6995ff11-ce44-41a5-a748-5375de98db40
+Customer Lifetime Value,CLV,Predicted net profit attributed to the entire future relationship with a customer.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,4822a10e-89ac-4494-807f-102b6ae30f83
+Personally Identifiable Information,PII,Any data that could potentially identify a specific individual.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,aee09403-b033-4a9b-8cb9-022155681544
+Net Revenue,NR,Total revenue minus returns refunds and discounts over a given period.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,1e9c2ba2-3c54-44bc-8306-2bde5ec0fa19
+Active User,AU,A user who has performed at least one qualifying action in the trailing 30 days.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,1bcd1c74-49b0-4164-8e0f-466e5da3401e
+Churn Rate,,Percentage of customers who stop using the product over a defined time window.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,1ac2fab5-96e4-4ce9-be1e-773fc7ccb113
+Data Steward,,Role responsible for the quality and governance of a specific data domain.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,959a0f7a-f2d5-4bc8-9887-865964875a0c
+Master Data,MDM,Authoritative consistent reference data shared across systems and processes.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,1a5ba79f-09bd-41e6-9f9d-da86aadf579d
+Sensitive Data,,Data that requires elevated protection due to regulatory or business risk.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,ef2ff3ac-a37f-4906-b7ce-aacdda8eb925
+Source of Truth,SoT,The authoritative system or dataset for a given business entity or metric.,Draft,7d5f6c53-0818-4505-be79-d0f56d041046,TestDomain1,560cc0b7-6896-412f-b458-7b0fe0efca8b

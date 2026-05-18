@@ -1,0 +1,11 @@
+name,acronym,description,status
+Customer,CUST,An individual or organization that purchases goods or services from the company.,Draft
+Customer Lifetime Value,CLV,Predicted net profit attributed to the entire future relationship with a customer.,Draft
+Personally Identifiable Information,PII,Any data that could potentially identify a specific individual.,Draft
+Net Revenue,NR,Total revenue minus returns refunds and discounts over a given period.,Draft
+Active User,AU,A user who has performed at least one qualifying action in the trailing 30 days.,Draft
+Churn Rate,,Percentage of customers who stop using the product over a defined time window.,Draft
+Data Steward,,Role responsible for the quality and governance of a specific data domain.,Draft
+Master Data,MDM,Authoritative consistent reference data shared across systems and processes.,Draft
+Sensitive Data,,Data that requires elevated protection due to regulatory or business risk.,Draft
+Source of Truth,SoT,The authoritative system or dataset for a given business entity or metric.,Draft
